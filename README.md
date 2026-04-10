@@ -78,21 +78,22 @@ You can locate the APK in your project directory at this path and transfer it to
 
 ```
 lib/
-├── core/               # Shared utilities, constants, DI, network, and helpers
-│   ├── constants/
-│   ├── di/
-│   ├── errors/
-│   ├── network/
-│   └── utils/
-├── data/               # Models, repositories, and data sources
-│   ├── models/
-│   └── repositories/
-└── presentation/       # UI layer with Cubits, screens, and widgets
+├── core/
+│   ├── constants/       # AppConstants, AppTheme
+│   ├── di/              # GetIt service locator
+│   ├── errors/          # Failure classes
+│   ├── network/         # Dio NetworkClient
+│   ├── usecases/        # App use case implementations
+│   └── utils/           # Responsive helper, DioExceptionMapper
+├── data/
+│   ├── models/          # Room, Booking, BookingRequest
+│   └── repositories/    # RoomRepository, BookingRepository (abstract + impl)
+└── presentation/
     ├── cubits/
-    │   ├── rooms/
-    │   └── booking/
-    ├── screens/
-    └── widgets/
+    │   ├── rooms/        # RoomsCubit + RoomsState
+    │   └── booking/      # BookingCubit + BookingState
+    ├── screens/          # RoomsScreen, BookingScreen
+    └── widgets/          # Reusable UI components
 ```
 
 ### apk file present in release folder
