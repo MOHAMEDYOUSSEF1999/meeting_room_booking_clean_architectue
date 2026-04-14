@@ -77,23 +77,6 @@ You can locate the APK in your project directory at this path and transfer it to
 ### Architecture: Clean Architecture + Clean-ish Layering
 
 ```
-lib/
-├── core/
-│   ├── constants/       # AppConstants, AppTheme
-│   ├── di/              # GetIt service locator
-│   ├── errors/          # Failure classes
-│   ├── network/         # Dio NetworkClient
-│   ├── usecases/        # App use case implementations
-│   └── utils/           # Responsive helper, DioExceptionMapper
-├── data/
-│   ├── models/          # Room, Booking, BookingRequest
-│   └── repositories/    # RoomRepository, BookingRepository (abstract + impl)
-└── presentation/
-    ├── cubits/
-    │   ├── rooms/        # RoomsCubit + RoomsState
-    │   └── booking/      # BookingCubit + BookingState
-    ├── screens/          # RoomsScreen, BookingScreen
-    └── widgets/          # Reusable UI components
-```
+gi
 
 ### apk file present in release folder
